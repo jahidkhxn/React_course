@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+/* =========================
+   1. HEADER LAYOUT
+========================= */
+
+
 .header {
     width: 100%;
     box-sizing: border-box;
@@ -19,6 +24,84 @@
     top: 0;
     z-index: 1000;
 }
+
+/* =========================
+   2. NAVIGATION LINKS
+========================= */
+
+.nav1 h1{
+    color: #5fcf80;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.nav2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: auto;
+}
+
+.nav2 > ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav2 ul a{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.nav2 ul a:hover {
+    color: #5fcf80;
+}
+
+/* Header Button */
+
+.custom-btn {
+    background-color: #5fcf80;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* menu button */
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    background: transparent;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+
+.nav3 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav3 button {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.menu-overlay {
+    display: none;
+}
+
+.nav2 ul a.home-link {
+    color: #5fcf80;
+}
+
+/* =========================
+   3. DROPDOWN
+========================= */
 
 .nav2 .dropdown {
     position: relative;
@@ -42,6 +125,8 @@
 }
 
 .nav2 .dropdown-toggle {
+    display: flex;
+    align-items: center;
     background: transparent;
     border: none;
     font-family: inherit;
@@ -52,6 +137,25 @@
     align-items: center;
     cursor: pointer;
     gap: 8px;
+    transition: color 0.3s ease;
+}
+
+.dropdown-arrow {
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.3s ease;
+
+}
+
+.dropdown:hover .dropdown-toggle {
+    color: #5fcf80;
+}
+
+.dropdown:hover .dropdown-arrow {
+    transform: translate(2px) rotate(225deg);
 }
 
 .nav2 .dropdown-menu,
@@ -135,6 +239,11 @@
     color: #5fcf80;
 }
 
+/* =========================
+   4. MEDIA QUERIES
+========================= */
+
+
 @media screen and (min-width: 1201px) {
     .dropdown:hover > .dropdown-menu,
     .deep-dropdown:hover > .deep-menu,
@@ -161,73 +270,7 @@
     }
 }
 
-.nav1 h1{
-    color: #5fcf80;
-    font-family: Arial, Helvetica, sans-serif;
-    cursor: pointer;
-}
-.nav2 {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-left: auto;
-}
 
-.nav2 > ul {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    list-style: none;
-}
-
-.nav2 ul a{
-    text-decoration: none;
-    color: black;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 18px;
-}
-
-.nav2 ul a:hover {
-    color: #5fcf80;
-}
-
-.custom-btn {
-    background-color: #5fcf80;
-    color: white;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    cursor: pointer;
-}
-
-/* menu button */
-.menu-icon {
-    display: none;
-    font-size: 28px;
-    background: transparent;
-    border: none;
-    color: black;
-    cursor: pointer;
-}
-
-.nav3 {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.nav3 button {
-    flex-shrink: 0;
-    white-space: nowrap;
-}
-
-.menu-overlay {
-    display: none;
-}
-
-.nav2 ul a.home-link {
-    color: #5fcf80;
-}
 
 @media screen and (max-width: 1200px) {
     
@@ -309,6 +352,10 @@
     }
 }
 
+/* =========================
+   5. MOBILE OVERLAY
+========================= */
+
 @media screen and (max-width: 480px) {
 
     .header {
@@ -366,6 +413,11 @@
     }
     
 }
+
+
+/* =========================
+    6. ANIMATION/EFFECTS
+========================= */
 
 @keyframes menuAnimation {
     from {

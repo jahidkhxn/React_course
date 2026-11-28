@@ -1,4 +1,4 @@
-import Button from './Button'
+import Button from '../Button/Button'
 import './Header.css'
 import { useState } from 'react'
 
@@ -36,7 +36,8 @@ function Header(){
                             onClick={() => setDropdownOpen(!dropdownOpen)}
                             
                         >
-                            Dropdown ⌄
+                            Dropdown
+                            <span className='dropdown-arrow'></span>
                         </button>
 
                         <ul className={dropdownOpen ? "dropdown-menu show" : "dropdown-menu"}> 
