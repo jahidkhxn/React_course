@@ -42,13 +42,10 @@ function Header(){
 
                         <ul className={dropdownOpen ? "dropdown-menu show" : "dropdown-menu"}> 
                             <li><a href="#">Dropdown 1</a></li>
-                            <li className='"deep-dropdown'>
-                                <button
-                                    className='"dropdown-toggle'
-                                    onClick={() => setDeepOpen(!deepOpen)}
-                                    aria-expanded={deepOpen}
-                                >
+                            <li className='deep-dropdown'>
+                                <button>
                                     Deep Dropdown
+                                    
                                 </button>
 
                                 <ul className={deepOpen ? "deep-menu show" : "deep-menu"}>

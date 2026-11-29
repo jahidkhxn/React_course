@@ -115,13 +115,8 @@
 
 .dropdown, 
 .deep-dropdown {
-    background-color: white;
-    min-width: 220px;
-    padding: 12px 0;
-    border-radius: 5px;
-    list-style: none;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
     position: relative;
+    list-style: none;
 }
 
 .nav2 .dropdown-toggle {
@@ -138,6 +133,7 @@
     cursor: pointer;
     gap: 8px;
     transition: color 0.3s ease;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .dropdown-arrow {
@@ -239,34 +235,26 @@
     color: #5fcf80;
 }
 
+
+
+
 /* =========================
    4. MEDIA QUERIES
 ========================= */
 
 
 @media screen and (min-width: 1201px) {
-    .dropdown:hover > .dropdown-menu,
-    .deep-dropdown:hover > .deep-menu,
-    .nav2 .dropdown-menu.show,
-    .nav2 .deep-menu.show {
+    
+    .dropdown:hover > .dropdown-menu {
         opacity: 1;
         visibility: visible;
         transform: translateY(0);
     }
 
-    .dropdown,
-    .deep-dropdown {
-        position: relative;
-    }
-
-    .dropdown-menu,
-    .deep-menu {
-        position: absolute;
-        opacity: 0;
-        visibility: hidden;
-        transform: translateY(15px);
-        transition: all 0.3s ease;
-        z-index: 1001;
+    .deep-dropdown:hover > .deep-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
     }
 }
 
@@ -349,6 +337,25 @@
 
     .nav1 h1 {
         font-size: 26px;
+    }
+
+    .nav2 .dropdown-menu,
+    .nav2 .deep-menu {
+        display: none;
+        position: static;
+        width: 100%;
+        min-width: 0;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        padding: 5px 10px;
+    }
+
+    .nav2 .dropdown-menu.show,
+    .nav2 .deep-menu.show {
+        display: flex;
+        gap: 0;
     }
 }
 

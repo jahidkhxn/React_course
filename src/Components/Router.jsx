@@ -1,8 +1,8 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom"
-import Navbar from "./Navbar"
-import Button from "./Button"
-import Header from "./Header"
-import Section from "./Section"
+
+import Button from "./Button/Button"
+import Header from "./Header/Header"
+import Section from "./Section/Section"
 import Home from "./Home"
 
 
@@ -11,7 +11,7 @@ import Home from "./Home"
 const routers = createBrowserRouter([
     {
         path: '/',
-        element: <Navbar />
+        
     },
     {
         path: '/about',
