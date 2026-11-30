@@ -4,6 +4,8 @@ import Preloader from "./Preloader/Preloader"
 import Section from "./Section/Section"
 import About from "./About/About"
 import ScrollTop from "./ScrollTop/ScrollTop"
+import Counter from "./Counter/Counter"
+
 
 
 
@@ -28,6 +30,8 @@ function Home() {
           <Header />
           <Section />
           <About />
+          <Counter />
+          
           <ScrollTop />
         </>
       )
