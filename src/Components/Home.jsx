@@ -32,7 +32,7 @@ function Home() {
           <Section />
           <About />
           <Counter />
-          <MeraApp />
+          
           <ScrollTop />
         </>
       )
