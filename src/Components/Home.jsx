@@ -28,12 +28,12 @@ function Home() {
           <Preloader />
       ) : (
         <>
-          <Header />
+          {/* <Header />
           <Section />
           <About />
-          <Counter />
-          
-          <ScrollTop />
+          <Counter /> */}
+          <MeraApp />
+          {/* <ScrollTop /> */}
         </>
       )
       }

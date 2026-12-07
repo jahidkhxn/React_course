@@ -4,19 +4,24 @@ import useMyData from "./Godown"
 
 const Borrower = () =>{
 
-    const {name,age,city,updateName,updateAge,updateCity} = useMyData()
+    const {name, age, City, showData } = useMyData()
 
     return (
         <>
         <div>
 
-            <h1>Name: {name}</h1>
-            <h1>Age: {age}</h1>
-            <h1>City: {city}</h1>
+            <label htmlFor="">Name:</label> <br />
+            <input type="text" /> <br />
+            <label htmlFor="">Age:</label> <br />
+            <input type="number" /> <br />
+            <label htmlFor="">City:</label> <br />
+            <input type="text" /> <br />
+            <label htmlFor="">Password:</label> <br />
+            <input type="password" name="" id="" /> <br />
+            <label htmlFor=""><input type="checkbox" name="" id=""  />I agree to the {" "}<a href="#">terms & Condtions</a>{" "}the{" "} <a href="#">Privacy Policy</a></label> <br />
 
-            <button onClick={()=> updateName('Jahid Khan')}>Update name</button>
-            <button onClick={()=> updateAge(20)}>Update name</button>
-            <button onClick={()=> updateCity('New Delhi')}>Update name</button>
+            <button onClick={()=> showData()}>Submit </button>
+            
         </div>
         </>
     )
