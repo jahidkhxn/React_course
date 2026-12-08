@@ -6,6 +6,7 @@ import About from "./About/About"
 import ScrollTop from "./ScrollTop/ScrollTop"
 import Counter from "./Counter/Counter"
 import MeraApp from "./API/MeraApp"
+import Myapp from "./Loginpage/Myapp"
 
 
 
@@ -32,8 +33,9 @@ function Home() {
           <Section />
           <About />
           <Counter /> */}
-          <MeraApp />
+          {/* <MeraApp /> */}
           {/* <ScrollTop /> */}
+          <Myapp />
         </>
       )
       }
